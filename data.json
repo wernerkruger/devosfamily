@@ -2,7 +2,9 @@
   "rootId": "45984996",
   "rootIds": [
     "45984996",
-    "459849961"
+    "459849961",
+    "459849962",
+    "459849963"
   ],
   "people": {
     "45984996": {
@@ -28,6 +30,36 @@
       "lastNameAtBirth": "De Vos",
       "lastNameCurrent": "De Vos",
       "birthDate": "1955-10-31",
+      "deathDate": "",
+      "birthLocation": "Bethal, Transvaal, South Africa",
+      "deathLocation": "",
+      "generation": 1,
+      "fatherId": "26322173",
+      "motherId": "45985006"
+    },
+    "459849962": {
+      "id": "459849962",
+      "name": "Gertruida Zacharia De Vos",
+      "firstName": "Gertruida",
+      "middleName": "Zacharia",
+      "lastNameAtBirth": "De Vos",
+      "lastNameCurrent": "van Zyl",
+      "birthDate": "1961-04-06",
+      "deathDate": "",
+      "birthLocation": "Bethal, Transvaal, South Africa",
+      "deathLocation": "",
+      "generation": 1,
+      "fatherId": "26322173",
+      "motherId": "45985006"
+    },
+    "459849963": {
+      "id": "459849963",
+      "name": "Nicolaas Tjaart De Vos",
+      "firstName": "Nicolaas",
+      "middleName": "Tjaart",
+      "lastNameAtBirth": "De Vos",
+      "lastNameCurrent": "De Vos",
+      "birthDate": "1968-09-01",
       "deathDate": "",
       "birthLocation": "Bethal, Transvaal, South Africa",
       "deathLocation": "",

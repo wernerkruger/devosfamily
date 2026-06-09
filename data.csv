@@ -1,6 +1,8 @@
 SlotGeneration,Id,Father,Mother,FirstName,MiddleName,LastNameAtBirth,LastNameCurrent,BirthDate,BirthLocation,DeathDate,DeathLocation
 1,45984996,26322173,45985006,Anna,Catharina,De Vos,Kruger,1953-11-05,"Bethal, Transvaal, South Africa",,
 1,459849961,26322173,45985006,Johannes,Nicolaas,De Vos,De Vos,1955-10-31,"Bethal, Transvaal, South Africa",,
+1,459849962,26322173,45985006,Gertruida,Zacharia,De Vos,van Zyl,1961-04-06,"Bethal, Transvaal, South Africa",,
+1,459849963,26322173,45985006,Nicolaas,Tjaart,De Vos,De Vos,1968-09-01,"Bethal, Transvaal, South Africa",,
 2,26322173,26150420,26150389,Frederik Christoffel,,de Vos,de Vos,1928-03-09,,2009-06-20,"Pretoria, Tshwane, Gauteng, South Africa"
 2,45985006,45985751,45985762,Anna,Catharina,Van Der Merwe,De Vos,1930-06-13,,2023-00-00,"Pretoria, Tshwane, Gauteng, South Africa"
 3,26150420,24543949,26161163,Johannes Nicolaas,,de Vos,de Vos,1900-03-30,,1966-07-23,"Kinross, Highveld Ridge, Transvaal, South Africa"
