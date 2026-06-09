@@ -12,12 +12,8 @@
   --border: #d8d0c4;
   --accent: #3d6b4f;
   --accent-hover: #2f543e;
-  --male: #dce8f3;
-  --male-border: #7ba3c4;
-  --female: #f5e0e8;
-  --female-border: #c4879a;
-  --unknown: #eceae6;
-  --unknown-border: #b8b2a8;
+  --card-bg: #ffffff;
+  --card-border: #c8bfb2;
   --line: #a89f92;
   --shadow: 0 2px 8px rgba(44, 42, 38, 0.08);
 }
@@ -144,26 +140,12 @@ body {
 
 .person-card {
   width: min(220px, 80vw);
-  border: 2px solid var(--unknown-border);
+  border: 2px solid var(--card-border);
   border-radius: 12px;
-  background: var(--surface);
+  background: var(--card-bg);
   box-shadow: var(--shadow);
   overflow: hidden;
   transition: transform 0.15s, box-shadow 0.15s;
-}
-
-.person-card.male {
-  background: var(--male);
-  border-color: var(--male-border);
-}
-
-.person-card.female {
-  background: var(--female);
-  border-color: var(--female-border);
-}
-
-.person-card.unknown-gender {
-  background: var(--unknown);
 }
 
 .person-card:hover {

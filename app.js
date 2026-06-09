@@ -24,12 +24,6 @@
     return "";
   }
 
-  function genderClass(gender) {
-    if (gender === "Male") return "male";
-    if (gender === "Female") return "female";
-    return "unknown-gender";
-  }
-
   function hasParents(person) {
     return Boolean(person.fatherId || person.motherId);
   }
@@ -40,7 +34,7 @@
 
   function renderPersonCard(person, { isRoot = false } = {}) {
     const card = document.createElement("article");
-    card.className = `person-card ${genderClass(person.gender)}${isRoot ? " is-root" : ""}`;
+    card.className = `person-card${isRoot ? " is-root" : ""}`;
     card.dataset.personId = person.id;
 
     const header = document.createElement("div");

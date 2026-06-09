@@ -40,18 +40,19 @@ for (let i = 1; i < lines.length; i++) {
   const id = row.Id;
   if (!id || people.has(id)) continue;
 
-  const fatherId = row.EffectiveFatherId || row.Father;
-  const motherId = row.EffectiveMotherId || row.Mother;
+  const fatherId = row.Father;
+  const motherId = row.Mother;
 
   people.set(id, {
     id,
     name: [row.FirstName, row.MiddleName, row.LastNameAtBirth]
       .filter(Boolean)
       .join(" "),
+    wikiName: row.Name,
     firstName: row.FirstName,
     middleName: row.MiddleName,
-    lastName: row.LastNameAtBirth,
-    gender: row.Gender,
+    lastNameAtBirth: row.LastNameAtBirth,
+    lastNameCurrent: row.LastNameCurrent,
     birthDate: row.BirthDate,
     deathDate: row.DeathDate,
     birthLocation: row.BirthLocation,
