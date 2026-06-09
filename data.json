@@ -1,10 +1,13 @@
 {
   "rootId": "45984996",
+  "rootIds": [
+    "45984996",
+    "459849961"
+  ],
   "people": {
     "45984996": {
       "id": "45984996",
       "name": "Anna Catharina De Vos",
-      "wikiName": "De_Vos-2008",
       "firstName": "Anna",
       "middleName": "Catharina",
       "lastNameAtBirth": "De Vos",
@@ -20,7 +23,6 @@
     "459849961": {
       "id": "459849961",
       "name": "Johannes Nicolaas De Vos",
-      "wikiName": "De_Vos-2008",
       "firstName": "Johannes",
       "middleName": "Nicolaas",
       "lastNameAtBirth": "De Vos",
@@ -36,7 +38,6 @@
     "26322173": {
       "id": "26322173",
       "name": "Frederik Christoffel de Vos",
-      "wikiName": "De_Vos-1063",
       "firstName": "Frederik Christoffel",
       "middleName": "",
       "lastNameAtBirth": "de Vos",
@@ -52,7 +53,6 @@
     "45985006": {
       "id": "45985006",
       "name": "Anna Catharina Van Der Merwe",
-      "wikiName": "Van_Der_Merwe-9251",
       "firstName": "Anna",
       "middleName": "Catharina",
       "lastNameAtBirth": "Van Der Merwe",
@@ -68,7 +68,6 @@
     "26150420": {
       "id": "26150420",
       "name": "Johannes Nicolaas de Vos",
-      "wikiName": "De_Vos-1031",
       "firstName": "Johannes Nicolaas",
       "middleName": "",
       "lastNameAtBirth": "de Vos",
@@ -84,7 +83,6 @@
     "26150389": {
       "id": "26150389",
       "name": "Gertruida Zacharia Truter",
-      "wikiName": "Truter-337",
       "firstName": "Gertruida Zacharia",
       "middleName": "",
       "lastNameAtBirth": "Truter",
@@ -100,7 +98,6 @@
     "45985751": {
       "id": "45985751",
       "name": "Nicolaas Tjaart Van Der Merwe",
-      "wikiName": "Van_Der_Merwe-9253",
       "firstName": "Nicolaas",
       "middleName": "Tjaart",
       "lastNameAtBirth": "Van Der Merwe",
@@ -116,7 +113,6 @@
     "45985762": {
       "id": "45985762",
       "name": "Anna Catharina Blom",
-      "wikiName": "Blom-2211",
       "firstName": "Anna",
       "middleName": "Catharina",
       "lastNameAtBirth": "Blom",
@@ -132,7 +128,6 @@
     "24543949": {
       "id": "24543949",
       "name": "Thomas Ignatius de Vos",
-      "wikiName": "De_Vos-920",
       "firstName": "Thomas Ignatius",
       "middleName": "",
       "lastNameAtBirth": "de Vos",
@@ -148,7 +143,6 @@
     "26161163": {
       "id": "26161163",
       "name": "Johanna Wilhelmina Potgieter",
-      "wikiName": "Potgieter-2798",
       "firstName": "Johanna Wilhelmina",
       "middleName": "",
       "lastNameAtBirth": "Potgieter",
@@ -164,7 +158,6 @@
     "24520440": {
       "id": "24520440",
       "name": "Paul Johannes de Vos",
-      "wikiName": "De_Vos-916",
       "firstName": "Paul Johannes",
       "middleName": "",
       "lastNameAtBirth": "de Vos",
@@ -180,7 +173,6 @@
     "39799446": {
       "id": "39799446",
       "name": "Sara Jacoba Farera",
-      "wikiName": "Farera-3",
       "firstName": "Sara Jacoba",
       "middleName": "",
       "lastNameAtBirth": "Farera",
@@ -196,7 +188,6 @@
     "24156812": {
       "id": "24156812",
       "name": "Hendrick de Vos",
-      "wikiName": "De_Vos-892",
       "firstName": "Hendrick",
       "middleName": "",
       "lastNameAtBirth": "de Vos",
@@ -212,7 +203,6 @@
     "24168971": {
       "id": "24168971",
       "name": "Maria Petronella Hartogh",
-      "wikiName": "Hartogh-95",
       "firstName": "Maria Petronella",
       "middleName": "",
       "lastNameAtBirth": "Hartogh",
@@ -228,7 +218,6 @@
     "16069908": {
       "id": "16069908",
       "name": "Thomas Ignatius Ferreira",
-      "wikiName": "Ferreira-1189",
       "firstName": "Thomas Ignatius",
       "middleName": "",
       "lastNameAtBirth": "Ferreira",
@@ -244,7 +233,6 @@
     "16069875": {
       "id": "16069875",
       "name": "Maria Magdalena Marx",
-      "wikiName": "Marx-914",
       "firstName": "Maria Magdalena",
       "middleName": "",
       "lastNameAtBirth": "Marx",
@@ -260,7 +248,6 @@
     "4583047": {
       "id": "4583047",
       "name": "Dirk de Vos",
-      "wikiName": "De_Vos-82",
       "firstName": "Dirk",
       "middleName": "",
       "lastNameAtBirth": "de Vos",
@@ -276,7 +263,6 @@
     "4583048": {
       "id": "4583048",
       "name": "Geertruij Woutrina Lourens",
-      "wikiName": "Lourens-17",
       "firstName": "Geertruij Woutrina",
       "middleName": "",
       "lastNameAtBirth": "Lourens",
@@ -292,7 +278,6 @@
     "9592239": {
       "id": "9592239",
       "name": "Paulus Johannes Hartog",
-      "wikiName": "Hartog-147",
       "firstName": "Paulus Johannes",
       "middleName": "",
       "lastNameAtBirth": "Hartog",
@@ -308,7 +293,6 @@
     "32196560": {
       "id": "32196560",
       "name": "Maria Pieternella Hartogh",
-      "wikiName": "Hartogh-158",
       "firstName": "Maria Pieternella",
       "middleName": "",
       "lastNameAtBirth": "Hartogh",
@@ -324,7 +308,6 @@
     "33024874": {
       "id": "33024874",
       "name": "Thomas Ignatius Ferrida",
-      "wikiName": "Ferrida-1",
       "firstName": "Thomas Ignatius",
       "middleName": "",
       "lastNameAtBirth": "Ferrida",
@@ -340,7 +323,6 @@
     "6720089": {
       "id": "6720089",
       "name": "Maria Dorothea Marx",
-      "wikiName": "Marx-266",
       "firstName": "Maria Dorothea",
       "middleName": "",
       "lastNameAtBirth": "Marx",
@@ -356,7 +338,6 @@
     "8702371": {
       "id": "8702371",
       "name": "Johannes Petrus Marx",
-      "wikiName": "Marx-380",
       "firstName": "Johannes Petrus",
       "middleName": "",
       "lastNameAtBirth": "Marx",
@@ -372,7 +353,6 @@
     "12402869": {
       "id": "12402869",
       "name": "Martha Maria Haarhof",
-      "wikiName": "Haarhof-16",
       "firstName": "Martha Maria",
       "middleName": "",
       "lastNameAtBirth": "Haarhof",
@@ -388,7 +368,6 @@
     "1939428": {
       "id": "1939428",
       "name": "Wolterus de Vos",
-      "wikiName": "De_Vos-43",
       "firstName": "Wolterus",
       "middleName": "",
       "lastNameAtBirth": "de Vos",
@@ -404,7 +383,6 @@
     "36690876": {
       "id": "36690876",
       "name": "Maria Sophia Van der Bijl",
-      "wikiName": "Van_der_Bijl-239",
       "firstName": "Maria Sophia",
       "middleName": "",
       "lastNameAtBirth": "Van der Bijl",
@@ -420,7 +398,6 @@
     "21158293": {
       "id": "21158293",
       "name": "Petrús Laúrentz",
-      "wikiName": "Laúrentz-5",
       "firstName": "Petrús",
       "middleName": "",
       "lastNameAtBirth": "Laúrentz",
@@ -436,7 +413,6 @@
     "8054914": {
       "id": "8054914",
       "name": "Katrijna van der Byl",
-      "wikiName": "Van_der_Byl-45",
       "firstName": "Katrijna",
       "middleName": "",
       "lastNameAtBirth": "van der Byl",
@@ -452,7 +428,6 @@
     "9592161": {
       "id": "9592161",
       "name": "Philip Hartog",
-      "wikiName": "Hartog-146",
       "firstName": "Philip",
       "middleName": "",
       "lastNameAtBirth": "Hartog",
@@ -468,7 +443,6 @@
     "9953293": {
       "id": "9953293",
       "name": "Maria le Roex",
-      "wikiName": "Le_Roex-1",
       "firstName": "Maria",
       "middleName": "",
       "lastNameAtBirth": "le Roex",
@@ -484,7 +458,6 @@
     "39169377": {
       "id": "39169377",
       "name": "Johannes Hartoog",
-      "wikiName": "Hartoog-1",
       "firstName": "Johannes",
       "middleName": "",
       "lastNameAtBirth": "Hartoog",
@@ -500,7 +473,6 @@
     "9957525": {
       "id": "9957525",
       "name": "Magdalena le Roúx",
-      "wikiName": "Le_Roúx-675",
       "firstName": "Magdalena",
       "middleName": "",
       "lastNameAtBirth": "le Roúx",
@@ -516,7 +488,6 @@
     "4582481": {
       "id": "4582481",
       "name": "Ignacio Leopold Ferreira",
-      "wikiName": "Ferreira-112",
       "firstName": "Ignacio Leopold",
       "middleName": "",
       "lastNameAtBirth": "Ferreira",
@@ -532,7 +503,6 @@
     "12785401": {
       "id": "12785401",
       "name": "Martha Ter Blance",
-      "wikiName": "Ter_Blance-2",
       "firstName": "Martha",
       "middleName": "",
       "lastNameAtBirth": "Ter Blance",
@@ -548,7 +518,6 @@
     "8702353": {
       "id": "8702353",
       "name": "Johannes Theodorus Marx",
-      "wikiName": "Marx-377",
       "firstName": "Johannes Theodorus",
       "middleName": "",
       "lastNameAtBirth": "Marx",
@@ -564,7 +533,6 @@
     "2855231": {
       "id": "2855231",
       "name": "Dorothea Maria Bekker",
-      "wikiName": "Bekker-37",
       "firstName": "Dorothea Maria",
       "middleName": "",
       "lastNameAtBirth": "Bekker",
@@ -580,7 +548,6 @@
     "50537200": {
       "id": "50537200",
       "name": "Franz Haarhoff",
-      "wikiName": "Haarhoff-266",
       "firstName": "Franz",
       "middleName": "",
       "lastNameAtBirth": "Haarhoff",
@@ -596,7 +563,6 @@
     "22191677": {
       "id": "22191677",
       "name": "Maria Magdalena Vreede",
-      "wikiName": "Vreede-6",
       "firstName": "Maria Magdalena",
       "middleName": "",
       "lastNameAtBirth": "Vreede",
@@ -612,7 +578,6 @@
     "11558165": {
       "id": "11558165",
       "name": "Pieter Bijl",
-      "wikiName": "Bijl-46",
       "firstName": "Pieter",
       "middleName": "",
       "lastNameAtBirth": "Bijl",
@@ -628,7 +593,6 @@
     "2854898": {
       "id": "2854898",
       "name": "Anna Sophia Bosch",
-      "wikiName": "Bosch-88",
       "firstName": "Anna Sophia",
       "middleName": "",
       "lastNameAtBirth": "Bosch",
@@ -644,7 +608,6 @@
     "21158237": {
       "id": "21158237",
       "name": "Johann Lourens",
-      "wikiName": "Lourens-402",
       "firstName": "Johann",
       "middleName": "",
       "lastNameAtBirth": "Lourens",
@@ -660,7 +623,6 @@
     "4583054": {
       "id": "4583054",
       "name": "Woutrina Mostert",
-      "wikiName": "Mostert-31",
       "firstName": "Woutrina",
       "middleName": "",
       "lastNameAtBirth": "Mostert",
@@ -676,7 +638,6 @@
     "4583058": {
       "id": "4583058",
       "name": "Hester Terwinkel",
-      "wikiName": "Terwinkel-1",
       "firstName": "Hester",
       "middleName": "",
       "lastNameAtBirth": "Terwinkel",
@@ -692,7 +653,6 @@
     "4583078": {
       "id": "4583078",
       "name": "Paulus Hartog",
-      "wikiName": "Hartog-18",
       "firstName": "Paulus",
       "middleName": "",
       "lastNameAtBirth": "Hartog",
@@ -708,7 +668,6 @@
     "4583079": {
       "id": "4583079",
       "name": "Petronella Phillips",
-      "wikiName": "Phillips-5810",
       "firstName": "Petronella",
       "middleName": "",
       "lastNameAtBirth": "Phillips",
@@ -724,7 +683,6 @@
     "4583263": {
       "id": "4583263",
       "name": "Jean le Roux",
-      "wikiName": "Le_Roux-132",
       "firstName": "Jean",
       "middleName": "",
       "lastNameAtBirth": "le Roux",
@@ -740,7 +698,6 @@
     "11511207": {
       "id": "11511207",
       "name": "Marie le Lièvre",
-      "wikiName": "Le_Lièvre-18",
       "firstName": "Marie",
       "middleName": "",
       "lastNameAtBirth": "le Lièvre",
@@ -756,7 +713,6 @@
     "4582815": {
       "id": "4582815",
       "name": "Manuel Ferreira",
-      "wikiName": "Ferreira-113",
       "firstName": "Manuel",
       "middleName": "",
       "lastNameAtBirth": "Ferreira",
@@ -772,7 +728,6 @@
     "9957812": {
       "id": "9957812",
       "name": "Antónia do Espirito Santo Francisca da Costa",
-      "wikiName": "Da_Costa-69",
       "firstName": "Antónia do Espirito Santo",
       "middleName": "Francisca",
       "lastNameAtBirth": "da Costa",
@@ -788,7 +743,6 @@
     "10323382": {
       "id": "10323382",
       "name": "Estienne Terreblanche",
-      "wikiName": "Terreblanche-10",
       "firstName": "Estienne",
       "middleName": "",
       "lastNameAtBirth": "Terreblanche",
@@ -804,7 +758,6 @@
     "10117245": {
       "id": "10117245",
       "name": "Martha de Febre",
-      "wikiName": "De_Febre-1",
       "firstName": "Martha",
       "middleName": "",
       "lastNameAtBirth": "de Febre",
@@ -820,7 +773,6 @@
     "8702323": {
       "id": "8702323",
       "name": "Gerhardt Marx",
-      "wikiName": "Marx-373",
       "firstName": "Gerhardt",
       "middleName": "",
       "lastNameAtBirth": "Marx",
@@ -836,7 +788,6 @@
     "8702349": {
       "id": "8702349",
       "name": "Sybilla Cohen",
-      "wikiName": "Cohen-2105",
       "firstName": "Sybilla",
       "middleName": "",
       "lastNameAtBirth": "Cohen",
@@ -852,7 +803,6 @@
     "4783199": {
       "id": "4783199",
       "name": "Pieter Becker",
-      "wikiName": "Becker-1317",
       "firstName": "Pieter",
       "middleName": "",
       "lastNameAtBirth": "Becker",
@@ -868,7 +818,6 @@
     "10941541": {
       "id": "10941541",
       "name": "Jannetje de Klerck",
-      "wikiName": "De_Klerck-8",
       "firstName": "Jannetje",
       "middleName": "",
       "lastNameAtBirth": "de Klerck",
@@ -884,7 +833,6 @@
     "4582438": {
       "id": "4582438",
       "name": "Franz Haarhoff",
-      "wikiName": "Haarhoff-6",
       "firstName": "Franz",
       "middleName": "",
       "lastNameAtBirth": "Haarhoff",
@@ -900,7 +848,6 @@
     "37527792": {
       "id": "37527792",
       "name": "Maria Cathrina La Febre",
-      "wikiName": "La_Febre-21",
       "firstName": "Maria Cathrina",
       "middleName": "",
       "lastNameAtBirth": "La Febre",
@@ -916,7 +863,6 @@
     "10903144": {
       "id": "10903144",
       "name": "Gerrit Pietersz",
-      "wikiName": "Pietersz-38",
       "firstName": "Gerrit",
       "middleName": "",
       "lastNameAtBirth": "Pietersz",
@@ -932,7 +878,6 @@
     "8058293": {
       "id": "8058293",
       "name": "Sophia van den Tempel",
-      "wikiName": "Van_den_Tempel-4",
       "firstName": "Sophia",
       "middleName": "",
       "lastNameAtBirth": "van den Tempel",
@@ -948,7 +893,6 @@
     "2853835": {
       "id": "2853835",
       "name": "Dirk Bosch",
-      "wikiName": "Bosch-87",
       "firstName": "Dirk",
       "middleName": "",
       "lastNameAtBirth": "Bosch",
@@ -964,7 +908,6 @@
     "12859320": {
       "id": "12859320",
       "name": "Gertruyda Meyntinghs",
-      "wikiName": "Meyntinghs-1",
       "firstName": "Gertruyda",
       "middleName": "",
       "lastNameAtBirth": "Meyntinghs",
@@ -980,7 +923,6 @@
     "4198042": {
       "id": "4198042",
       "name": "Johannes Mostert",
-      "wikiName": "Mostert-26",
       "firstName": "Johannes",
       "middleName": "",
       "lastNameAtBirth": "Mostert",
@@ -996,7 +938,6 @@
     "11313446": {
       "id": "11313446",
       "name": "Aleida van Húls",
-      "wikiName": "Van_Húls-8",
       "firstName": "Aleida",
       "middleName": "",
       "lastNameAtBirth": "van Húls",
@@ -1012,7 +953,6 @@
     "4583059": {
       "id": "4583059",
       "name": "Lambert Terwinkel",
-      "wikiName": "Terwinkel-2",
       "firstName": "Lambert",
       "middleName": "",
       "lastNameAtBirth": "Terwinkel",
@@ -1028,7 +968,6 @@
     "4583060": {
       "id": "4583060",
       "name": "Anna Rietmoly",
-      "wikiName": "Rietmoly-1",
       "firstName": "Anna",
       "middleName": "",
       "lastNameAtBirth": "Rietmoly",
@@ -1044,7 +983,6 @@
     "40231960": {
       "id": "40231960",
       "name": "Johann Hartogh",
-      "wikiName": "Hartogh-176",
       "firstName": "Johann",
       "middleName": "",
       "lastNameAtBirth": "Hartogh",
@@ -1060,7 +998,6 @@
     "40249319": {
       "id": "40249319",
       "name": "Jannetje van Wijk",
-      "wikiName": "Van_Wijk-1198",
       "firstName": "Jannetje",
       "middleName": "",
       "lastNameAtBirth": "van Wijk",
@@ -1076,7 +1013,6 @@
     "27201015": {
       "id": "27201015",
       "name": "Phillipus van Bouton",
-      "wikiName": "Van_Bouton-1",
       "firstName": "Phillipus",
       "middleName": "",
       "lastNameAtBirth": "van Bouton",
@@ -1092,7 +1028,6 @@
     "27201526": {
       "id": "27201526",
       "name": "Susanna van Boegies",
-      "wikiName": "Van_Boegies-1",
       "firstName": "Susanna",
       "middleName": "",
       "lastNameAtBirth": "van Boegies",
@@ -1108,7 +1043,6 @@
     "6473991": {
       "id": "6473991",
       "name": "Guillaume de Haase",
-      "wikiName": "De_Haase-4",
       "firstName": "Guillaume",
       "middleName": "",
       "lastNameAtBirth": "de Haase",
@@ -1124,7 +1058,6 @@
     "4583327": {
       "id": "4583327",
       "name": "Marie-Catherine Durier",
-      "wikiName": "Durier-1",
       "firstName": "Marie-Catherine",
       "middleName": "",
       "lastNameAtBirth": "Durier",
@@ -1140,7 +1073,6 @@
     "24966739": {
       "id": "24966739",
       "name": "António Guedes",
-      "wikiName": "Guedes-19",
       "firstName": "António",
       "middleName": "",
       "lastNameAtBirth": "Guedes",
@@ -1156,7 +1088,6 @@
     "19749115": {
       "id": "19749115",
       "name": "Gracia Unknown",
-      "wikiName": "Unknown-422872",
       "firstName": "Gracia",
       "middleName": "",
       "lastNameAtBirth": "Unknown",
@@ -1172,7 +1103,6 @@
     "24970682": {
       "id": "24970682",
       "name": "Sebastião da Costa",
-      "wikiName": "Da_Costa-214",
       "firstName": "Sebastião",
       "middleName": "",
       "lastNameAtBirth": "da Costa",
@@ -1188,7 +1118,6 @@
     "5679221": {
       "id": "5679221",
       "name": "Maria Peres",
-      "wikiName": "Peres-26",
       "firstName": "Maria",
       "middleName": "",
       "lastNameAtBirth": "Peres",
@@ -1204,7 +1133,6 @@
     "5086640": {
       "id": "5086640",
       "name": "Louis Terreblanque",
-      "wikiName": "Terreblanque-1",
       "firstName": "Louis",
       "middleName": "",
       "lastNameAtBirth": "Terreblanque",
@@ -1220,7 +1148,6 @@
     "5086641": {
       "id": "5086641",
       "name": "Catherine Miessonnier",
-      "wikiName": "Miessonnier-1",
       "firstName": "Catherine",
       "middleName": "",
       "lastNameAtBirth": "Miessonnier",
@@ -1236,7 +1163,6 @@
     "15177473": {
       "id": "15177473",
       "name": "Pierre le Fèbre",
-      "wikiName": "Le_Fèbre-84",
       "firstName": "Pierre",
       "middleName": "",
       "lastNameAtBirth": "le Fèbre",
@@ -1252,7 +1178,6 @@
     "1939813": {
       "id": "1939813",
       "name": "Marie de Grave",
-      "wikiName": "De_Grave-2",
       "firstName": "Marie",
       "middleName": "",
       "lastNameAtBirth": "de Grave",
@@ -1268,7 +1193,6 @@
     "8702322": {
       "id": "8702322",
       "name": "Johannes Marx",
-      "wikiName": "Marx-372",
       "firstName": "Johannes",
       "middleName": "",
       "lastNameAtBirth": "Marx",
@@ -1284,7 +1208,6 @@
     "8702316": {
       "id": "8702316",
       "name": "Agnes Dackweiler",
-      "wikiName": "Dackweiler-1",
       "firstName": "Agnes",
       "middleName": "",
       "lastNameAtBirth": "Dackweiler",
@@ -1300,7 +1223,6 @@
     "36694547": {
       "id": "36694547",
       "name": "Dederich Cönen",
-      "wikiName": "Cönen-75",
       "firstName": "Dederich",
       "middleName": "",
       "lastNameAtBirth": "Cönen",
@@ -1316,7 +1238,6 @@
     "36694571": {
       "id": "36694571",
       "name": "Margareth Arretz",
-      "wikiName": "Arretz-2",
       "firstName": "Margareth",
       "middleName": "",
       "lastNameAtBirth": "Arretz",
@@ -1332,7 +1253,6 @@
     "7347985": {
       "id": "7347985",
       "name": "Johannis Dietrich Becker",
-      "wikiName": "Becker-2194",
       "firstName": "Johannis",
       "middleName": "Dietrich",
       "lastNameAtBirth": "Becker",
@@ -1348,7 +1268,6 @@
     "8964922": {
       "id": "8964922",
       "name": "Sibella van der Upwich",
-      "wikiName": "Van_der_Upwich-8",
       "firstName": "Sibella",
       "middleName": "",
       "lastNameAtBirth": "van der Upwich",
@@ -1364,7 +1283,6 @@
     "10955711": {
       "id": "10955711",
       "name": "Pieter de Clerck",
-      "wikiName": "De_Clerck-34",
       "firstName": "Pieter",
       "middleName": "",
       "lastNameAtBirth": "de Clerck",
@@ -1380,7 +1298,6 @@
     "7348064": {
       "id": "7348064",
       "name": "Sara Couchet",
-      "wikiName": "Couchet-2",
       "firstName": "Sara",
       "middleName": "",
       "lastNameAtBirth": "Couchet",

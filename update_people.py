@@ -4,7 +4,7 @@ Regenerate data.js and data.json from data.csv for the family tree website.
 
 Expected CSV columns:
   SlotGeneration, Id, Father, Mother,
-  Name, FirstName, MiddleName, LastNameAtBirth, LastNameCurrent,
+  FirstName, MiddleName, LastNameAtBirth, LastNameCurrent,
   BirthDate, BirthLocation, DeathDate, DeathLocation
 
 After adding or editing rows in data.csv, run:
@@ -35,7 +35,7 @@ def display_name(row: dict[str, str]) -> str:
     return " ".join(part for part in parts if part)
 
 
-def load_people(csv_path: Path) -> tuple[dict[str, dict], str]:
+def load_people(csv_path: Path) -> tuple[dict[str, dict], list[str]]:
     people: dict[str, dict] = {}
 
     with csv_path.open(newline="", encoding="utf-8") as handle:
@@ -54,7 +54,6 @@ def load_people(csv_path: Path) -> tuple[dict[str, dict], str]:
             people[person_id] = {
                 "id": person_id,
                 "name": display_name(row),
-                "wikiName": row.get("Name", "").strip(),
                 "firstName": row.get("FirstName", "").strip(),
                 "middleName": row.get("MiddleName", "").strip(),
                 "lastNameAtBirth": row.get("LastNameAtBirth", "").strip(),
@@ -72,11 +71,21 @@ def load_people(csv_path: Path) -> tuple[dict[str, dict], str]:
     if root is None:
         raise SystemExit("No root person found (SlotGeneration = 1).")
 
-    return people, root["id"]
+    roots = sorted(
+        (person for person in people.values() if person["generation"] == 1),
+        key=lambda person: (person["birthDate"] or "9999", person["name"]),
+    )
+    root_ids = [person["id"] for person in roots]
+
+    return people, root_ids
 
 
-def write_outputs(base_dir: Path, people: dict[str, dict], root_id: str) -> None:
-    payload = {"rootId": root_id, "people": people}
+def write_outputs(base_dir: Path, people: dict[str, dict], root_ids: list[str]) -> None:
+    payload = {
+        "rootId": root_ids[0],
+        "rootIds": root_ids,
+        "people": people,
+    }
 
     data_js = base_dir / "data.js"
     data_json = base_dir / "data.json"
@@ -99,11 +108,11 @@ def main() -> None:
         print(f"CSV not found: {csv_path}", file=sys.stderr)
         raise SystemExit(1)
 
-    people, root_id = load_people(csv_path)
-    write_outputs(base_dir, people, root_id)
+    people, root_ids = load_people(csv_path)
+    write_outputs(base_dir, people, root_ids)
 
-    root_name = people[root_id]["name"]
-    print(f"Updated tree data for {len(people)} people. Root: {root_name}")
+    root_names = ", ".join(people[root_id]["name"] for root_id in root_ids)
+    print(f"Updated tree data for {len(people)} people. Root generation: {root_names}")
 
 
 if __name__ == "__main__":

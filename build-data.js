@@ -48,7 +48,6 @@ for (let i = 1; i < lines.length; i++) {
     name: [row.FirstName, row.MiddleName, row.LastNameAtBirth]
       .filter(Boolean)
       .join(" "),
-    wikiName: row.Name,
     firstName: row.FirstName,
     middleName: row.MiddleName,
     lastNameAtBirth: row.LastNameAtBirth,
@@ -63,14 +62,25 @@ for (let i = 1; i < lines.length; i++) {
   });
 }
 
-const root = [...people.values()].find((p) => p.generation === 1);
-if (!root) {
+const roots = [...people.values()]
+  .filter((p) => p.generation === 1)
+  .sort((a, b) => {
+    const aDate = a.birthDate || "9999";
+    const bDate = b.birthDate || "9999";
+    if (aDate !== bDate) return aDate.localeCompare(bDate);
+    return a.name.localeCompare(b.name);
+  });
+
+if (!roots.length) {
   console.error("No root person found (SlotGeneration = 1).");
   process.exit(1);
 }
 
+const rootIds = roots.map((p) => p.id);
+
 const payload = {
-  rootId: root.id,
+  rootId: rootIds[0],
+  rootIds,
   people: Object.fromEntries(people),
 };
 
@@ -83,4 +93,6 @@ fs.writeFileSync(
   JSON.stringify(payload, null, 2) + "\n"
 );
 
-console.log(`Built data for ${people.size} people. Root: ${root.name}`);
+console.log(
+  `Built data for ${people.size} people. Root generation: ${roots.map((p) => p.name).join(", ")}`
+);

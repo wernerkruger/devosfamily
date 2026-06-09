@@ -138,6 +138,46 @@ body {
   background: var(--line);
 }
 
+.siblings-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  position: relative;
+  padding-top: 1.25rem;
+}
+
+.siblings-row::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 10%;
+  right: 10%;
+  height: 1px;
+  background: var(--line);
+}
+
+.sibling-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.siblings-row > .person-card {
+  position: relative;
+}
+
+.siblings-row > .person-card::before {
+  content: "";
+  position: absolute;
+  top: -1.25rem;
+  left: 50%;
+  width: 1px;
+  height: 1.25rem;
+  background: var(--line);
+  transform: translateX(-50%);
+}
+
 .person-card {
   width: min(220px, 80vw);
   border: 2px solid var(--card-border);
@@ -255,5 +295,17 @@ body {
 
   .parent-slot::after {
     height: 0.75rem;
+  }
+
+  .siblings-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 0;
+  }
+
+  .siblings-row::before,
+  .siblings-row > .person-card::before {
+    display: none;
   }
 }

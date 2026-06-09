@@ -1,8 +1,12 @@
 (function () {
   "use strict";
 
-  const { rootId, people } = FAMILY_DATA;
-  const expanded = new Set([rootId]);
+  const { rootId, rootIds = [rootId], people } = FAMILY_DATA;
+  const rootGeneration = rootIds.map((id) => people[id]).filter(Boolean);
+  const initialRoot = rootGeneration[0];
+  const expanded = new Set(
+    initialRoot && hasParents(initialRoot) ? [parentKey(initialRoot)] : []
+  );
 
   function formatDate(raw) {
     if (!raw) return "";
@@ -28,11 +32,58 @@
     return Boolean(person.fatherId || person.motherId);
   }
 
+  function parentKey(person) {
+    return `p:${person.fatherId || ""}:${person.motherId || ""}`;
+  }
+
+  function siblingKey(person) {
+    if (!person.fatherId && !person.motherId) {
+      return `solo:${person.id}`;
+    }
+    return `${person.fatherId || ""}|${person.motherId || ""}`;
+  }
+
+  function comparePeople(a, b) {
+    const aDate = a.birthDate || "9999";
+    const bDate = b.birthDate || "9999";
+    if (aDate !== bDate) return aDate.localeCompare(bDate);
+    return a.name.localeCompare(b.name);
+  }
+
   function getPerson(id) {
     return id ? people[id] || null : null;
   }
 
-  function renderPersonCard(person, { isRoot = false } = {}) {
+  function getSiblings(person, { atRoot = false } = {}) {
+    if (atRoot) {
+      return [...rootGeneration].sort(comparePeople);
+    }
+
+    const key = siblingKey(person);
+    if (key.startsWith("solo:")) {
+      return [person];
+    }
+
+    return Object.values(people)
+      .filter((candidate) => siblingKey(candidate) === key)
+      .sort(comparePeople);
+  }
+
+  function isParentsExpanded(person) {
+    return expanded.has(parentKey(person));
+  }
+
+  function toggleParents(person) {
+    const key = parentKey(person);
+    if (expanded.has(key)) {
+      expanded.delete(key);
+    } else {
+      expanded.add(key);
+    }
+    renderTree();
+  }
+
+  function renderPersonCard(person, { isRoot = false, siblings = [person] } = {}) {
     const card = document.createElement("article");
     card.className = `person-card${isRoot ? " is-root" : ""}`;
     card.dataset.personId = person.id;
@@ -49,13 +100,13 @@
     expandBtn.className = "expand-btn";
     expandBtn.title = hasParents(person) ? "Toggle parents" : "No parents recorded";
     expandBtn.setAttribute("aria-label", `Toggle parents of ${person.name}`);
-    expandBtn.textContent = expanded.has(person.id) ? "−" : "+";
+    expandBtn.textContent = isParentsExpanded(person) ? "−" : "+";
 
     if (hasParents(person)) {
-      expandBtn.setAttribute("aria-expanded", String(expanded.has(person.id)));
+      expandBtn.setAttribute("aria-expanded", String(isParentsExpanded(person)));
       expandBtn.addEventListener("click", (event) => {
         event.stopPropagation();
-        togglePerson(person.id);
+        toggleParents(person);
       });
     } else {
       expandBtn.disabled = true;
@@ -114,12 +165,26 @@
     return slot;
   }
 
+  function renderSiblingCards(siblings, { isRoot = false } = {}) {
+    if (siblings.length === 1) {
+      return renderPersonCard(siblings[0], { isRoot });
+    }
+
+    const row = document.createElement("div");
+    row.className = "siblings-row";
+    siblings.forEach((person) => {
+      row.appendChild(renderPersonCard(person, { isRoot, siblings }));
+    });
+    return row;
+  }
+
   function renderBranch(person, { isRoot = false } = {}) {
+    const siblings = getSiblings(person, { atRoot: isRoot });
     const branch = document.createElement("div");
     branch.className = "person-branch";
-    branch.dataset.branchId = person.id;
+    branch.dataset.branchId = siblings.map((sibling) => sibling.id).join("-");
 
-    if (expanded.has(person.id) && hasParents(person)) {
+    if (isParentsExpanded(person) && hasParents(person)) {
       const parentsRow = document.createElement("div");
       parentsRow.className = "parents-row";
       parentsRow.append(
@@ -129,34 +194,24 @@
       branch.appendChild(parentsRow);
     }
 
-    branch.appendChild(renderPersonCard(person, { isRoot }));
+    branch.appendChild(renderSiblingCards(siblings, { isRoot }));
     return branch;
   }
 
   function renderTree() {
-    const root = getPerson(rootId);
     const container = document.getElementById("tree-root");
     container.innerHTML = "";
 
     const tree = document.createElement("div");
     tree.className = "tree";
-    tree.appendChild(renderBranch(root, { isRoot: true }));
+    tree.appendChild(renderBranch(rootGeneration[0], { isRoot: true }));
     container.appendChild(tree);
   }
 
-  function togglePerson(id) {
-    if (expanded.has(id)) {
-      expanded.delete(id);
-    } else {
-      expanded.add(id);
-    }
-    renderTree();
-  }
-
   function expandAll() {
-    Object.keys(people).forEach((id) => {
-      if (hasParents(people[id])) {
-        expanded.add(id);
+    Object.values(people).forEach((person) => {
+      if (hasParents(person)) {
+        expanded.add(parentKey(person));
       }
     });
     renderTree();
@@ -164,7 +219,9 @@
 
   function collapseAll() {
     expanded.clear();
-    expanded.add(rootId);
+    if (initialRoot && hasParents(initialRoot)) {
+      expanded.add(parentKey(initialRoot));
+    }
     renderTree();
   }
 
